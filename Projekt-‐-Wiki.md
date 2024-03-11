@@ -6,4 +6,4 @@ Projektem zarządzają:
 * Oskar Szubert
 * Jakub Wawszczyk
 
-Projekt będzie programem renderującym przestrzeń 3D wraz z edytorem poziomów (plan wstępny).
+Projekt będzie programem renderującym przestrzeń 3D-podobną wraz z edytorem poziomów (plan wstępny).
